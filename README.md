@@ -1,6 +1,6 @@
 # OKX Proof-of-Reserves
 
-## Background
+## Background 
 
 OKX launches [Proof of Reserves (PoR)](https://www.okx.com/proof-of-reserves) to improve the security and transparency
 of user's assets. These tools will allow you to independently audit OKX's Proof of Reserves and verify OKX's reserves
